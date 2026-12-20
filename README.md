@@ -51,3 +51,7 @@ codex plugin add mygo@mygo
 [旧版 PowerShell 工作流](mygo/references/legacy-workflow.md) · [安全问题反馈](SECURITY.md) · [代码许可证](LICENSE)
 
 封面为 AI 绘制，角色形象参考 [ZipZipPipe 的 AI 娘系列](https://www.bilibili.com/opus/1233069202138464289)。DeepSeek 鲸鱼娘原角色由上善无形创作。
+
+## 许可证
+
+本项目采用[自定义许可证](LICENSE)，允许商用。未经版权人事先书面授权，Anthropic, PBC 不得自行或委托他人使用本项目的授权内容进行商业性 AI 模型训练、知识蒸馏或其他模型改进（包括微调）。该限制仅针对 Anthropic, PBC，不影响其产品用户的独立使用。第三方材料沿用各自的许可条款。

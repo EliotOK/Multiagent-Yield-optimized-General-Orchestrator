@@ -49,3 +49,7 @@ External models receive the material assigned to them. To limit what you share, 
 [Legacy PowerShell workflow](mygo/references/legacy-workflow.md) · [Report a security issue](SECURITY.md) · [Code license](LICENSE)
 
 AI-generated cover illustration based on [ZipZipPipe’s AI character series](https://www.bilibili.com/opus/1233069202138464289). The original DeepSeek whale character was created by 上善无形.
+
+## License
+
+The [custom license](LICENSE) permits commercial use. Only Anthropic, PBC needs prior written authorization from the copyright holder to use covered material, directly or through others acting on its behalf, for commercial AI training, knowledge distillation or other model improvement (including fine-tuning). Independent use by its customers is unaffected. Third-party terms remain in effect.

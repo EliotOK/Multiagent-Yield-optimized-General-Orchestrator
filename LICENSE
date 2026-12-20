@@ -1,16 +1,28 @@
-MIT License
+Custom License with an Anthropic Commercial AI Restriction
 
-Copyright (c) 2026
+Copyright (c) 2026 EliotOK
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
+in the Software, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
+The above copyright notice and this entire license shall be included in all
 copies or substantial portions of the Software.
+
+Commercial use is permitted subject to the following limited exception.
+Without prior written authorization from the copyright holder, Anthropic, PBC may not use the Software, in whole or in part, directly or through
+others acting on its behalf, for any of the following commercial purposes:
+training AI models, distilling knowledge from or into AI models, or
+otherwise improving AI models (including fine-tuning). This restriction
+applies only to Anthropic, PBC and cannot be waived by a sublicense.
+It does not restrict independent use by customers of Anthropic products.
+
+This license covers only material the copyright holder has authority to
+license. Third-party material remains subject to its own terms. Nothing
+here limits rights available independently of this license.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

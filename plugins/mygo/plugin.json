@@ -9,7 +9,7 @@
   },
   "homepage": "https://github.com/EliotOK/Multiagent-Yield-optimized-General-Orchestrator",
   "repository": "https://github.com/EliotOK/Multiagent-Yield-optimized-General-Orchestrator",
-  "license": "MIT",
+  "license": "LicenseRef-EliotOK-Anthropic-AI",
   "extensions": {
     "com.openai": {
       "onboardingSkill": "./skills/mygo/SKILL.md",
